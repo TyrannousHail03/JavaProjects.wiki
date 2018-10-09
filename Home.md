@@ -4,6 +4,10 @@ _**Welcome to the JavaProjects wiki!**_
 
 This repository is meant to house all of my smaller Java Projects. Some of these were inspired from options for a Computer Science Class Final Project packet, which I chose to complete, while many of them are just for fun. 
 
+
+***
+
+
 So far, the projects that I have lined out to complete for this repository are:
 
 1. Mortgage Calculator
