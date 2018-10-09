@@ -22,7 +22,10 @@ So far, the projects that I have lined out to complete for this repository are:
 14. Problem Counter
 15. Exact Value of Unit Circle Calculator
 
-</hr>
+
+***
+
 In working order:
+
 1. 6 Trig Function Calculator
 2. Dog Age Calculator
